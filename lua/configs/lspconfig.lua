@@ -48,6 +48,7 @@ vim.lsp.config("rust_analyzer", {
         renderColons = true,
         typeHints = {
           enable = true,
+          displayTypes = true,
           hideClosureInitialization = false,
           hideNamedConstructor = false,
         },
