@@ -1,7 +1,72 @@
 require("nvchad.configs.lspconfig").defaults()
 
+vim.lsp.config("rust_analyzer", {
+  settings = {
+    ["rust-analyzer"] = {
+      cargo = {
+        allFeatures = true,
+        autoReload = true,
+      },
+      checkOnSave = {
+        enable = true,
+        command = "clippy",
+      },
+      procMacro = {
+        enable = true,
+      },
+      completion = {
+        autoimport = {
+          enable = true,
+        },
+        postfix = {
+          enable = true,
+        },
+      },
+      hover = {
+        actions = {
+          enable = true,
+          implementations = {
+            enable = true,
+          },
+          references = {
+            enable = true,
+          },
+          run = {
+            enable = true,
+          },
+        },
+      },
+      inlayHints = {
+        bindingModeHints = { enable = true },
+        chainingHints = { enable = true },
+        closingBraceHints = { enable = true, minLines = 25 },
+        closureReturnTypeHints = { enable = "always" },
+        lifetimeElisionHints = { enable = "always" },
+        maxLength = 25,
+        parameterHints = { enable = true },
+        reborrowHints = { enable = "always" },
+        renderColons = true,
+        typeHints = {
+          enable = true,
+          hideClosureInitialization = false,
+          hideNamedConstructor = false,
+        },
+      },
+      lens = {
+        enable = true,
+        implementations = { enable = true },
+        references = {
+          adt = { enable = true },
+          enumVariant = { enable = true },
+          method = { enable = true },
+          trait = { enable = true },
+        },
+        run = { enable = true },
+      },
+    },
+  },
+})
+
 local servers = { "html", "cssls", "rust_analyzer", "clangd" }
 vim.lsp.enable(servers)
-
--- read :h vim.lsp.config for changing options of lsp servers 
 
