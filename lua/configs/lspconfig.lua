@@ -14,12 +14,17 @@ vim.lsp.config("rust_analyzer", {
       procMacro = {
         enable = true,
       },
+      imports = {
+        group = {
+          enable = false,
+        },
+      },
       completion = {
         autoimport = {
           enable = true,
         },
         postfix = {
-          enable = true,
+          enable = false,
         },
       },
       hover = {

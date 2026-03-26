@@ -39,6 +39,19 @@ return {
           require "configs.null-ls"
         end,
       },
+      {
+        "ray-x/lsp_signature.nvim",
+        event = "VeryLazy",
+        opts = {},
+        config = function()
+          require("lsp_signature").setup({
+            doc_lines = 0,
+            handler_opts = {
+              border = "none",
+            },
+          })
+        end,
+      },
     },
     config = function()
       require "nvchad.configs.lspconfig"
