@@ -13,7 +13,7 @@ local sources = {
   b.formatting.rustfmt.with { filetypes = { "rs" } },
   b.formatting.usort,
   b.formatting.prettierd.with { filetypes = { "html", "js", "css", "yml", "yaml", "md", "ts" } },
-  b.formatting.clang_format,
+  b.formatting.clang_format.with { filetypes = { "c", "cpp", "objc", "objcpp", "cuda", "proto" } },
 
   -- Lua
   b.formatting.stylua,

@@ -73,6 +73,21 @@ vim.lsp.config("rust_analyzer", {
   },
 })
 
+vim.lsp.config("clangd", {
+  cmd = {
+    "clangd",
+    "--background-index",
+    "--clang-tidy",
+    "--completion-style=detailed",
+    "--header-insertion=iwyu",
+    "--suggest-missing-includes",
+  },
+  init_options = {
+    usePlaceholders = true,
+    completeUnimported = true,
+  },
+})
+
 local servers = { "html", "cssls", "rust_analyzer", "clangd" }
 vim.lsp.enable(servers)
 
