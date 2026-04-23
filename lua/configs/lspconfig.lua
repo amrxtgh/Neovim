@@ -8,7 +8,7 @@ vim.lsp.config("rust_analyzer", {
         autoReload = true,
       },
       checkOnSave = {
-        enable = true,
+        enable = false,
         command = "clippy",
       },
       procMacro = {
@@ -90,4 +90,3 @@ vim.lsp.config("clangd", {
 
 local servers = { "html", "cssls", "rust_analyzer", "clangd" }
 vim.lsp.enable(servers)
-
