@@ -15,11 +15,11 @@ Before installing Voidvim, ensure you have the following dependencies installed 
 
 ## Installation
 
-You can install Voidvim using the provided `setup.sh` script, which will remove your existing Neovim configuration and automatically clone this repository directly into `~/.config/nvim`.
+You can install Voidvim using the provided `setup.sh` script, which will remove your existing Neovim configuration and automatically clone this repository directly into `~/.config/nvim` (placing the config files from the `Voidvim/` directory at the root).
 
 1. Download and run the setup script:
    ```bash
-   bash <(curl -s https://raw.githubusercontent.com/amrxtgh/Voidvim/main/setup.sh)
+   bash <(curl -s https://raw.githubusercontent.com/amrxtgh/Neovim/main/setup.sh)
    ```
    *(Or you can manually clone the repo and run `./setup.sh`)*
 
@@ -31,14 +31,14 @@ You can install Voidvim using the provided `setup.sh` script, which will remove 
 
 ## Structure
 
-The configuration is organized as follows:
+The configuration is organized as follows (within the `Voidvim/` directory of this repo):
 
-- `init.lua`: Entry point, sets up core modules.
-- `lua/amrxtgh/`:
+- `Voidvim/init.lua`: Entry point, sets up core modules.
+- `Voidvim/lua/amrxtgh/`:
   - `init.lua`: Core module initialization.
   - `lazy_init.lua`: `lazy.nvim` bootstrap and configuration.
   - `set.lua`: General Neovim options and settings.
   - `remap.lua`: Keybindings and mappings.
   - `statusline.lua`: Custom statusline configuration.
   - `lazy/`: Plugin specifications for `lazy.nvim`.
-- `colors/`: Custom colorschemes (e.g., `elflord_custom`).
+- `Voidvim/colors/`: Custom colorschemes (e.g., `elflord_custom`).
