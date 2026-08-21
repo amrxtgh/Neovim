@@ -15,21 +15,15 @@ Before installing Voidvim, ensure you have the following dependencies installed 
 
 ## Installation
 
-You can install Voidvim easily by cloning the repository and running the provided `setup.sh` script, which will link the configuration to your `~/.config/nvim` directory.
+You can install Voidvim using the provided `setup.sh` script, which will remove your existing Neovim configuration and automatically clone this repository directly into `~/.config/nvim`.
 
-1. Clone the repository:
+1. Download and run the setup script:
    ```bash
-   git clone https://github.com/amrxtgh/Voidvim.git ~/.Voidvim
-   cd ~/.Voidvim
+   bash <(curl -s https://raw.githubusercontent.com/amrxtgh/Voidvim/main/setup.sh)
    ```
+   *(Or you can manually clone the repo and run `./setup.sh`)*
 
-2. Make the setup script executable and run it:
-   ```bash
-   chmod +x setup.sh
-   ./setup.sh
-   ```
-
-3. Start Neovim:
+2. Start Neovim:
    ```bash
    nvim
    ```
