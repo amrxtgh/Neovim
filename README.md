@@ -1,4 +1,4 @@
-# Voidvim
+# (void)vim
 
 Voidvim is a personal Neovim configuration built for performance, aesthetics, and productivity. It uses `lazy.nvim` for plugin management and features a customized `elflord` color scheme.
 
