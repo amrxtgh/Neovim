@@ -15,9 +15,9 @@ Before installing Voidvim, ensure you have the following dependencies installed 
 
 ## Installation
 
-You can install Voidvim easily using the provided `setup.sh` script. This script will safely back up your existing Neovim configuration, share, state, and cache directories before creating a symlink to this repository.
+You can install Voidvim easily by cloning the repository and running the provided `setup.sh` script, which will link the configuration to your `~/.config/nvim` directory.
 
-1. Clone the repository to your preferred location (e.g., `~/.Voidvim`):
+1. Clone the repository:
    ```bash
    git clone https://github.com/amrxtgh/Voidvim.git ~/.Voidvim
    cd ~/.Voidvim
@@ -35,24 +35,6 @@ You can install Voidvim easily using the provided `setup.sh` script. This script
    ```
    `lazy.nvim` will automatically bootstrap itself and install all configured plugins on the first launch.
 
-## Manual Installation
-
-If you prefer to install it manually without using the setup script:
-
-```bash
-# 1. Back up existing configuration (optional but recommended)
-mv ~/.config/nvim ~/.config/nvim.bak
-mv ~/.local/share/nvim ~/.local/share/nvim.bak
-mv ~/.local/state/nvim ~/.local/state/nvim.bak
-mv ~/.cache/nvim ~/.cache/nvim.bak
-
-# 2. Clone the repository directly to your Neovim config directory
-git clone https://github.com/amrxtgh/Voidvim.git ~/.config/nvim
-
-# 3. Start Neovim
-nvim
-```
-
 ## Structure
 
 The configuration is organized as follows:
@@ -66,4 +48,3 @@ The configuration is organized as follows:
   - `statusline.lua`: Custom statusline configuration.
   - `lazy/`: Plugin specifications for `lazy.nvim`.
 - `colors/`: Custom colorschemes (e.g., `elflord_custom`).
-
