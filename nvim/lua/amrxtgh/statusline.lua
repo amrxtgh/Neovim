@@ -17,14 +17,14 @@ local colors = {
     muted = "#4d7070",
 }
 
-vim.api.nvim_set_hl(0, "StModeNormal", { fg = colors.bg, bg = colors.cyan, bold = true })
-vim.api.nvim_set_hl(0, "StModeInsert", { fg = colors.bg, bg = colors.green, bold = true })
-vim.api.nvim_set_hl(0, "StModeVisual", { fg = colors.bg, bg = colors.purple, bold = true })
-vim.api.nvim_set_hl(0, "StModeReplace", { fg = colors.bg, bg = colors.red, bold = true })
-vim.api.nvim_set_hl(0, "StModeCommand", { fg = colors.bg, bg = colors.orange, bold = true })
+vim.api.nvim_set_hl(0, "StModeNormal", { fg = colors.cyan, bg = colors.bg_soft, bold = true })
+vim.api.nvim_set_hl(0, "StModeInsert", { fg = colors.green, bg = colors.bg_soft, bold = true })
+vim.api.nvim_set_hl(0, "StModeVisual", { fg = colors.purple, bg = colors.bg_soft, bold = true })
+vim.api.nvim_set_hl(0, "StModeReplace", { fg = colors.red, bg = colors.bg_soft, bold = true })
+vim.api.nvim_set_hl(0, "StModeCommand", { fg = colors.orange, bg = colors.bg_soft, bold = true })
 vim.api.nvim_set_hl(0, "StMiddle", { fg = colors.fg_dim, bg = colors.bg_alt })
-vim.api.nvim_set_hl(0, "StRight", { fg = colors.fg, bg = colors.bg_soft })
-vim.api.nvim_set_hl(0, "StError", { fg = colors.bg, bg = colors.red, bold = true })
+vim.api.nvim_set_hl(0, "StRight", { fg = colors.fg_dim, bg = colors.bg_soft })
+vim.api.nvim_set_hl(0, "StError", { fg = colors.red, bg = colors.bg_soft, bold = true })
 
 local modes = {
     ["n"] = { "NORMAL", "StModeNormal" },
