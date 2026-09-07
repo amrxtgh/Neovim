@@ -20,13 +20,18 @@ custom elflord colorscheme — deep teal bg, cyan highlights, pink cursor. looks
 
 ## install
 
-```
-bash <(curl -s https://raw.githubusercontent.com/amrxtgh/Neovim/main/setup.sh)
+this repo is a submodule of [.dotfiles](https://github.com/amrxtgh/.dotfiles). clone the dotfiles and run `script.sh` to set everything up — including this config.
+
+if you only want the neovim config:
+
+```bash
+git clone https://github.com/amrxtgh/Neovim.git ~/.config/nvim
+cd ~/.config/nvim
+mv Voidvim/* .
+rm -rf Voidvim
 ```
 
-opens nvim, lazy bootstraps on first launch, done.
-
-or clone it yourself and run `./setup.sh`.
+lazy.nvim bootstraps on first launch.
 
 ## keybindings
 
