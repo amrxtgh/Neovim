@@ -6,7 +6,7 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
     vim.api.nvim_echo({
       { "Failed to clone lazy.nvim:\n", "ErrorMsg" },
       { out, "WarningMsg" },
-      { "\nPress any key to exit..." },
+      { "\nPress any key to exit...", "MoreMsg" },
     }, true, {})
     vim.fn.getchar()
     os.exit(1)
@@ -15,8 +15,39 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
-  spec = "amrxtgh.lazy",
+  spec = {
+    -- LazyVim core and its enabled extras must be imported first.
+    {
+      "LazyVim/LazyVim",
+      import = "lazyvim.plugins",
+      opts = { colorscheme = "elflord_refined" },
+    },
+    -- Existing custom plugins and LazyVim-compatible overrides.
+    { import = "amrxtgh.lazy" },
+    -- Omarchy feature specs and non-theme customizations.
+    { import = "plugins" },
+  },
+  defaults = {
+    lazy = false,
+    version = false,
+  },
+  install = { colorscheme = { "elflord_refined" } },
+  checker = {
+    enabled = true,
+    notify = false,
+  },
   change_detection = { notify = false },
   rocks = { enabled = false },
-  git = { url_format = "git@github.com:%s.git", },
+  git = { url_format = "git@github.com:%s.git" },
+  performance = {
+    rtp = {
+      disabled_plugins = {
+        "gzip",
+        "tarPlugin",
+        "tohtml",
+        "tutor",
+        "zipPlugin",
+      },
+    },
+  },
 })

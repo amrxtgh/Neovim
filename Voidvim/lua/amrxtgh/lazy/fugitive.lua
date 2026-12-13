@@ -2,7 +2,7 @@ return {
 	"tpope/vim-fugitive",
 
 	config = function ()
-		vim.keymap.set("n", "<leader>gs", vim.cmd.Git)
+		vim.keymap.set("n", "<leader>gv", vim.cmd.Git, { desc = "Fugitive Git" })
 
 
 		local amrxtgh_fugitive = vim.api.nvim_create_augroup("amrxtgh_fugitive", {})
